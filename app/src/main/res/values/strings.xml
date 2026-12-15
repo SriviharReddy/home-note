@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Home Note</string>
+    <string name="widget_title">Notes</string>
+    <string name="widget_description">Compact checklist widget to view, add, and complete notes directly from your home screen.</string>
+    <string name="add_note_desc">Add note</string>
+    <string name="open_app_desc">Open Home Note</string>
+    <string name="mark_done_desc">Mark note as done</string>
+    <string name="mark_undone_desc">Mark note as not done</string>
+    <string name="widget_empty_title">No notes yet</string>
+    <string name="widget_empty_cta">Tap + to add</string>
+    <string name="preview_note_1">Buy milk and coffee</string>
+    <string name="preview_note_2">Call electrician</string>
+    <string name="preview_note_3">Send invoice</string>
+</resources>
